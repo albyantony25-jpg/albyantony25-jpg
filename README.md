@@ -32,32 +32,6 @@
 
 ---
 
-### 🔥 Featured Projects
 
-#### 🔁 [TestLoop](#)
-A feedback-loop AI agent that generates pytest tests for Python source code, runs them, evaluates results, and retries on failure — built phase-by-phase under a strict Master Project Specification to prioritize deep learning over vibecoding.
-- **Stack:** FastAPI · Groq API (LLM) · pytest · Python
-- **Highlights:** LLM-generated tests with structured JSON output, subprocess-based test runner, rule-based evaluator, agent loop with max-iteration retry and failure-context feedback, structured observability logging
-
-#### ⚡ [VoltIQ](#)
-AI-powered home energy intelligence platform delivering usage insights and recommendations.
-- **Stack:** FastAPI · PostgreSQL · GPT-4o · Groq API (Llama 3.3 70B) · Next.js 14
-- **Deployed:** Railway (backend) · Vercel (frontend)
-
-#### 🩺 [SkinSense AI](#)
-ML-powered skin condition detection and analysis tool, built as a team project.
-- **Role:** Backend Lead
-- **Stack:** Python · Keras/TensorFlow · REST API
-- **Live:** [Frontend](https://skinsense-ai-eight.vercel.app) · [Backend](https://skinsense-ai-93p9.onrender.com)
-
----
-
-
-### 🎯 Currently
-
-- 🔍 Sharpening DSA + System design for interviews.
-- 🛠️ Polishing production-grade projects for placements.
-
----
 
 
